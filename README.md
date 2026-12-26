@@ -1,16 +1,23 @@
-## Hi there 👋
+# 你好，我是 Lin-fei-yan
 
-<!--
-**Lin-fei-yan/Lin-fei-yan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+户外照明与电源线供应商。做太阳能庭院灯、太阳能灯串和配套电源线，也帮客户做出口认证与合规。
 
-Here are some ideas to get you started:
+## 我在做什么
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **太阳能照明**：太阳能庭院灯、灯串、户外装饰灯
+- **电源线与线材**：CCC、UL/cUL、VDE/ENEC、RoHS/REACH、ISO 9001 认证配套
+- **出口合规**：欧洲 Ecodesign、CBAM 碳足迹等
+
+## 我关注的
+
+- 欧洲商超与园艺渠道（Action、Aldi、Lidl、Argos 等）的新品和档期
+- 美国关税、出口管制与产地选择
+- 汇率与全球宏观（USD/CNY）
+
+## 联系
+
+- 邮箱：`[你的邮箱]`
+- 微信：`[你的微信]`
+- 所在地：`[城市]`
+
+> 这里只放公开信息；报价、客户名单、成本数据不在 GitHub 上公开。
